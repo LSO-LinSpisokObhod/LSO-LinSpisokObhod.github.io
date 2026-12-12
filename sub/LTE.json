@@ -33,7 +33,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "подписка #LSO© обновлена 2026-12-11 18:03:05 [#LSO - #LinSpisokObhod]",
+      "tag": "подписка #LSO© обновлена 2026-12-12 10:44:13 [#LSO - #LinSpisokObhod]",
       "server": "update.lso",
       "server_port": 443,
       "uuid": "update",
@@ -62,7 +62,7 @@
     },
     {
       "type": "vless",
-      "tag": "Подписка #LSO© Всего конфигов: 50 [#LSO - #LinSpisokObhod]",
+      "tag": "Подписка #LSO© Всего конфигов: 47 [#LSO - #LinSpisokObhod]",
       "server": "all.lso",
       "server_port": 443,
       "uuid": "all",
@@ -73,7 +73,7 @@
     },
     {
       "type": "vless",
-      "tag": "Подписка #LSO© Vless: 49 [#LSO - #LinSpisokObhod]",
+      "tag": "Подписка #LSO© Vless: 45 [#LSO - #LinSpisokObhod]",
       "server": "vless.about.lso",
       "server_port": 443,
       "uuid": "vless",
@@ -95,7 +95,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "Подписка #LSO© Hy2: 0 [#LSO - #LinSpisokObhod]",
+      "tag": "Подписка #LSO© Hy2: 1 [#LSO - #LinSpisokObhod]",
       "server": "hy2.about.lso",
       "server_port": 443,
       "password": "hy2",
@@ -142,28 +142,102 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "Russia | willowjournal.gazette.help | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "185.229.9.157",
-      "server_port": 444,
-      "uuid": "0de87d0c-02f9-5f14-a9ea-7867035e09dc",
+      "type": "hysteria2",
+      "tag": "France | fr3.umarketvpn.pro | HYSTERIA2 | [#LSO - #LinSpisokObhod]",
+      "server": "82.24.142.18",
+      "server_port": 443,
+      "password": "0debbafb-d40b-43ec-81e8-1d2566d714c1",
       "tls": {
         "enabled": true,
-        "server_name": "willowjournal.gazette.help",
+        "server_name": "fr3.umarketvpn.pro",
         "alpn": [
-          "http/1.1"
-        ],
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "France | fr3.umarketvpn.pro | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "82.24.142.18",
+      "server_port": 443,
+      "uuid": "0debbafb-d40b-43ec-81e8-1d2566d714c1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr3.umarketvpn.pro",
+        "reality": {
+          "enabled": true,
+          "public_key": "vsih_MV2EqBkRu_bb0Fvdrdp_1jXGbIbDUqSZeikeC4",
+          "short_id": "fee3f9515dab6de9"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "France | fr3.umarketvpn.pro | XHTTP | [#LSO - #LinSpisokObhod]",
+      "server": "82.24.142.18",
+      "server_port": 8443,
+      "uuid": "0debbafb-d40b-43ec-81e8-1d2566d714c1",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr3.umarketvpn.pro",
+        "reality": {
+          "enabled": true,
+          "public_key": "8zhZgrZdtl38Gm0qXB8-8dQ8J3cpHNG1zzw1Yp0sfns",
+          "short_id": "8b7248c446f496c5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "France | fr3.umarketvpn.pro | XHTTP | [#LSO - #LinSpisokObhod]",
+      "server": "82.24.142.18",
+      "server_port": 8443,
+      "uuid": "0debbafb-d40b-43ec-81e8-1d2566d714c1",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr3.umarketvpn.pro",
+        "reality": {
+          "enabled": true,
+          "public_key": "8zhZgrZdtl38Gm0qXB8-8dQ8J3cpHNG1zzw1Yp0sfns",
+          "short_id": "8b7248c446f496c5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Sweden | shop.lunarchaff.com | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "88.216.129.114",
+      "server_port": 443,
+      "uuid": "1434e9d6-6407-421e-90c9-49e68e81bcea",
+      "tls": {
+        "enabled": true,
+        "server_name": "shop.lunarchaff.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/white25-fresh-ws",
-        "headers": {
-          "Host": "willowjournal.gazette.help"
-        }
+        "type": "grpc",
+        "service_name": "moktana.net.v1.StreamService"
       }
     },
     {
@@ -235,6 +309,74 @@
     },
     {
       "type": "vless",
+      "tag": "Germany | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "185.254.98.52",
+      "server_port": 10443,
+      "uuid": "2303184d-2b88-4244-905c-630182502084",
+      "tls": {
+        "enabled": true,
+        "server_name": "passport.yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "kFbLiztysJGEnqzWRH1JLbPzDUZyaI1eglpD4ORSOyA",
+          "short_id": "309975573a744b32"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Sweden | lunarchaff.com | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "88.216.129.165",
+      "server_port": 443,
+      "uuid": "233171ce-3632-4ad8-8c7e-9a77134d2b5a",
+      "tls": {
+        "enabled": true,
+        "server_name": "lunarchaff.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "moktana.net.v1.StreamService"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Sweden | lunarchaff.com | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "88.216.189.153",
+      "server_port": 443,
+      "uuid": "233171ce-3632-4ad8-8c7e-9a77134d2b5a",
+      "tls": {
+        "enabled": true,
+        "server_name": "lunarchaff.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "moktana.net.v1.StreamService"
+      }
+    },
+    {
+      "type": "vless",
       "tag": "Germany | 8d3887t.nl25.h1clayd.shop | TCP | [#LSO - #LinSpisokObhod]",
       "server": "91.238.123.35",
       "server_port": 443,
@@ -246,220 +388,6 @@
           "enabled": true,
           "public_key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM",
           "short_id": "3c32e1d148f1b29c"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | lk.sowt.app | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "95.129.232.245",
-      "server_port": 443,
-      "uuid": "34bb0601-2003-4643-bb91-a412ee101f09",
-      "tls": {
-        "enabled": true,
-        "server_name": "lk.sowt.app",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/videos/session/mp4",
-        "headers": {
-          "Host": "lk.sowt.app"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Germany | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "132.243.242.244",
-      "server_port": 9543,
-      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Germany | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "132.243.242.246",
-      "server_port": 9543,
-      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Germany | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "132.243.242.97",
-      "server_port": 9543,
-      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Germany | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "146.103.42.119",
-      "server_port": 9543,
-      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Germany | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "146.103.42.138",
-      "server_port": 9543,
-      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Germany | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "195.133.93.179",
-      "server_port": 9543,
-      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Germany | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "195.216.169.229",
-      "server_port": 9543,
-      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Germany | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "2.26.11.234",
-      "server_port": 9543,
-      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Germany | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "212.192.3.222",
-      "server_port": 9543,
-      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
         },
         "utls": {
           "enabled": true,
@@ -571,13 +499,37 @@
     },
     {
       "type": "vless",
-      "tag": "Russia | edge-ingest.cyou | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "185.178.208.167",
+      "tag": "Sweden | shop.lunarchaff.com | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "88.216.129.114",
       "server_port": 443,
-      "uuid": "57905e5b-017e-44e7-a3a8-973c68582460",
+      "uuid": "58b3a7e0-e709-4241-a55a-837616735601",
       "tls": {
         "enabled": true,
-        "server_name": "edge-ingest.cyou",
+        "server_name": "shop.lunarchaff.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "moktana.net.v1.StreamService"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Ukraine | v2n4.11676767.xyz | WebSocket | [#LSO - #LinSpisokObhod]",
+      "server": "88.218.92.157",
+      "server_port": 8443,
+      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+      "tls": {
+        "enabled": true,
+        "server_name": "v2n4.11676767.xyz",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -585,23 +537,41 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/live/profile/watch"
+        "path": "/",
+        "headers": {
+          "Host": "v2n4.11676767.xyz"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "unknown | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "iry51llqkg3y.whitenetwork.cloud",
-      "server_port": 8448,
-      "uuid": "643f33ad-5132-4150-8f9a-a8eee3b376fe",
+      "tag": "Russia | data.gitpacket.pro | XHTTP | [#LSO - #LinSpisokObhod]",
+      "server": "95.129.236.76",
+      "server_port": 443,
+      "uuid": "63789d1d-c713-4a25-8264-e0c8d8aa95e7",
+      "tls": {
+        "enabled": true,
+        "server_name": "data.gitpacket.pro",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "The Netherlands | platform-api.max.ru | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "213.165.39.134",
+      "server_port": 443,
+      "uuid": "6a251a93-8eee-43b5-92ed-ecadedcfd0a8",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "passport.yandex.ru",
+        "server_name": "platform-api.max.ru",
         "reality": {
           "enabled": true,
-          "public_key": "0CqG1bve7Hc-kLpAnxXVdfR_MJlf8L_GM7O9oTn8e34",
-          "short_id": "9c90870157ed4bb3"
+          "public_key": "Gtz3xOdQdWSocdx4NNie6s-bsa9VDiG6thqanJ4h31s",
+          "short_id": "6f3332a09b0ab6d1"
         },
         "utls": {
           "enabled": true,
@@ -635,17 +605,57 @@
     },
     {
       "type": "vless",
-      "tag": "Sweden | cloud.on3ok.com | GRPC | [#LSO - #LinSpisokObhod]",
-      "server": "88.216.130.52",
-      "server_port": 443,
-      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "tag": "Estonia | s6xnqbaju7.mail.ru | XHTTP | [#LSO - #LinSpisokObhod]",
+      "server": "212.87.190.1",
+      "server_port": 9443,
+      "uuid": "708b554d-f505-4925-82d7-0cb488e440b6",
       "tls": {
         "enabled": true,
-        "server_name": "cloud.on3ok.com",
+        "server_name": "s6xnqbaju7.mail.ru",
         "reality": {
           "enabled": true,
-          "public_key": "shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q",
-          "short_id": "d1a124bd123d6fd6"
+          "public_key": "yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc",
+          "short_id": "773766fc725cf7f2"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "unknown | static.yandex.net | RAW | [#LSO - #LinSpisokObhod]",
+      "server": "de2.x8lab.org",
+      "server_port": 443,
+      "uuid": "7c234cd9-29a8-494b-b36a-3fed4d4f2c92",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.yandex.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
+          "short_id": "c44bcdb731f12c41"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Sweden | my.lunarchaff.com | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "88.216.129.114",
+      "server_port": 443,
+      "uuid": "8256a060-f82a-45b6-88e9-311f2c722521",
+      "tls": {
+        "enabled": true,
+        "server_name": "my.lunarchaff.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
         },
         "utls": {
           "enabled": true,
@@ -654,96 +664,55 @@
       },
       "transport": {
         "type": "grpc",
-        "service_name": "api.v1.StreamService"
+        "service_name": "moktana.net.v1.StreamService"
       }
     },
     {
       "type": "vless",
-      "tag": "Russia | d.nehtar.ru | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "95.129.236.149",
+      "tag": "Sweden | my.lunarchaff.com | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "88.216.129.165",
       "server_port": 443,
-      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "uuid": "8256a060-f82a-45b6-88e9-311f2c722521",
       "tls": {
         "enabled": true,
-        "server_name": "d.nehtar.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-        "headers": {
-          "Host": "d.nehtar.ru"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | cubeland.top | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "185.178.208.140",
-      "server_port": 443,
-      "uuid": "81d586b4-d555-491d-b72b-81bbeae1258d",
-      "tls": {
-        "enabled": true,
-        "server_name": "cubeland.top",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/client/session/connect"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | lk.sowt.app | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "95.129.232.245",
-      "server_port": 443,
-      "uuid": "8247493d-bb0d-441c-8cb1-87addf737d06",
-      "tls": {
-        "enabled": true,
-        "server_name": "lk.sowt.app",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/videos/session/mp4",
-        "headers": {
-          "Host": "lk.sowt.app"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Lithuania | bdc5a0t.lt3.h1clayd.click | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "185.81.164.139",
-      "server_port": 443,
-      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-      "tls": {
-        "enabled": true,
-        "server_name": "bdc5a0t.lt3.h1clayd.click",
+        "server_name": "my.lunarchaff.com",
         "reality": {
           "enabled": true,
-          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-          "short_id": "0b7a02ad3ef5b4e3"
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "moktana.net.v1.StreamService"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Sweden | my.lunarchaff.com | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "88.216.189.153",
+      "server_port": 443,
+      "uuid": "8256a060-f82a-45b6-88e9-311f2c722521",
+      "tls": {
+        "enabled": true,
+        "server_name": "my.lunarchaff.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "moktana.net.v1.StreamService"
       }
     },
     {
@@ -772,41 +741,38 @@
     },
     {
       "type": "vless",
-      "tag": "Sweden | store.shiftsforge.com | GRPC | [#LSO - #LinSpisokObhod]",
-      "server": "88.216.130.35",
+      "tag": "The Netherlands | coveo.com | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "216.86.70.155",
       "server_port": 443,
-      "uuid": "8b557c27-da14-4947-92d5-bbb75283c1b4",
+      "uuid": "930b18c0-f1d5-4135-9b01-a5d7a3bfeb87",
       "tls": {
         "enabled": true,
-        "server_name": "store.shiftsforge.com",
+        "server_name": "coveo.com",
         "reality": {
           "enabled": true,
-          "public_key": "YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg",
-          "short_id": "1ffa7edc68cbee82"
+          "public_key": "mYVPaj6dXZbzPP9ZTPWAZxHdePQ2CpGMQyRcrmg8kxQ",
+          "short_id": "ad2102c1"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "sync.v1.RelayService"
       }
     },
     {
       "type": "vless",
-      "tag": "unknown | live.vkvideo.ru | XHTTP | [#LSO - #LinSpisokObhod]",
-      "server": "sub.veilstart.store",
-      "server_port": 30908,
-      "uuid": "9be16b8a-41c9-4c85-b317-74410633a06a",
+      "tag": "Sweden | voidbytes.dev | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "185.134.201.226",
+      "server_port": 443,
+      "uuid": "98ada23a-633f-4a27-a138-989915c3d130",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "live.vkvideo.ru",
+        "server_name": "voidbytes.dev",
         "reality": {
           "enabled": true,
-          "public_key": "92eKHEWoCMF3oTqnzbJBoAHK707v4gfE3r1TM2GZmmA",
-          "short_id": "4c1b576b7e"
+          "public_key": "1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18",
+          "short_id": "59eee550a1014198"
         },
         "utls": {
           "enabled": true,
@@ -827,6 +793,27 @@
           "enabled": true,
           "public_key": "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg",
           "short_id": "31"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "unknown | storage.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "ultrafi3.scalenot.com",
+      "server_port": 443,
+      "uuid": "a9326747-fcd9-466d-b451-9495457edfae",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "569wS1NplrATtDNPloCVs9H6kA2W05ab9KNMO7LFIhs",
+          "short_id": "54861d36"
         },
         "utls": {
           "enabled": true,
@@ -869,6 +856,9 @@
       "tls": {
         "enabled": true,
         "server_name": "passport.yandex.ru",
+        "alpn": [
+          "h3"
+        ],
         "reality": {
           "enabled": true,
           "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
@@ -882,18 +872,18 @@
     },
     {
       "type": "vless",
-      "tag": "France | fr-ufo.maxleshax.icu | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "194.76.147.247",
+      "tag": "France | passport.yandex.ru | unknown | [#LSO - #LinSpisokObhod]",
+      "server": "161.97.160.224",
       "server_port": 443,
-      "uuid": "bae774e3-6813-41d2-8946-6e708bfa0a47",
+      "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fr-ufo.maxleshax.icu",
+        "server_name": "passport.yandex.ru",
         "reality": {
           "enabled": true,
-          "public_key": "bpfkkYZz8a9UYFJbn_YXgBoJL9egwyxHiqznMpXyPT8",
-          "short_id": "71c5a02053cc07ed"
+          "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
+          "short_id": "e6"
         },
         "utls": {
           "enabled": true,
@@ -903,7 +893,31 @@
     },
     {
       "type": "vless",
-      "tag": "Russia | cdn102.lowriderclub.fans | RAW | [#LSO - #LinSpisokObhod]",
+      "tag": "The Netherlands | ya.ru | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "213.109.147.121",
+      "server_port": 2443,
+      "uuid": "bc49044facc546b7a8b11eac79f69a2a",
+      "tls": {
+        "enabled": true,
+        "server_name": "ya.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "_aG_8krmCRyjM62CD1F3xNpSkliGD-h27gNNmVrcISE",
+          "short_id": "aabbccdd"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Russia | cdn102.lowriderclub.fans | TCP | [#LSO - #LinSpisokObhod]",
       "server": "185.229.9.177",
       "server_port": 49094,
       "uuid": "c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e",
@@ -989,6 +1003,22 @@
     },
     {
       "type": "vless",
+      "tag": "Switzerland | yandex.ru | XHTTP | [#LSO - #LinSpisokObhod]",
+      "server": "85.208.69.43",
+      "server_port": 33055,
+      "uuid": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
+      "tls": {
+        "enabled": true,
+        "server_name": "yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo",
+          "short_id": "77"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "Latvia | m.vk.com | TCP | [#LSO - #LinSpisokObhod]",
       "server": "45.38.143.210",
       "server_port": 30584,
@@ -1003,24 +1033,23 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "Cyprus | www.apple.com | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "185.177.73.146",
-      "server_port": 443,
-      "uuid": "d5e99617-9ced-4ce6-b245-b29fbde535da",
-      "flow": "xtls-rprx-vision",
+      "tag": "The Netherlands | n4k8s2u3p7.kaspers.icu | XHTTP | [#LSO - #LinSpisokObhod]",
+      "server": "88.210.12.89",
+      "server_port": 2096,
+      "uuid": "cfc856cf-f830-4f58-889c-11a7af76784e",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "n4k8s2u3p7.kaspers.icu",
         "reality": {
           "enabled": true,
-          "public_key": "1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg",
-          "short_id": "288eaa92"
+          "public_key": "cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc",
+          "short_id": "1febc316"
         },
         "utls": {
           "enabled": true,
@@ -1030,18 +1059,18 @@
     },
     {
       "type": "vless",
-      "tag": "Cyprus | www.apple.com | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "185.177.73.146",
+      "tag": "The Netherlands | n4k8s2u3p7.kaspers.icu | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "88.210.12.89",
       "server_port": 443,
-      "uuid": "d5e99617-9ced-4ce6-b245-b29fbde535da",
+      "uuid": "cfc856cf-f830-4f58-889c-11a7af76784e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "n4k8s2u3p7.kaspers.icu",
         "reality": {
           "enabled": true,
-          "public_key": "1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg",
-          "short_id": "288eaa92"
+          "public_key": "cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc",
+          "short_id": "2e7feb84"
         },
         "utls": {
           "enabled": true,
@@ -1051,17 +1080,17 @@
     },
     {
       "type": "vless",
-      "tag": "Russia | dzen.ru | GRPC | [#LSO - #LinSpisokObhod]",
-      "server": "151.248.116.172",
-      "server_port": 9448,
-      "uuid": "e619af60-043e-4636-878e-0add35e36791",
+      "tag": "Sweden | my.lunarchaff.com | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "88.216.189.153",
+      "server_port": 443,
+      "uuid": "eababe24-e616-4d04-a1f7-64d737181bf4",
       "tls": {
         "enabled": true,
-        "server_name": "dzen.ru",
+        "server_name": "my.lunarchaff.com",
         "reality": {
           "enabled": true,
-          "public_key": "FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik",
-          "short_id": "7062de7476118c96"
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
         },
         "utls": {
           "enabled": true,
@@ -1070,146 +1099,26 @@
       },
       "transport": {
         "type": "grpc",
-        "service_name": "sxlv9448"
+        "service_name": "moktana.net.v1.StreamService"
       }
     },
     {
       "type": "vless",
-      "tag": "Russia | dzen.ru | GRPC | [#LSO - #LinSpisokObhod]",
-      "server": "151.248.116.172",
-      "server_port": 9448,
-      "uuid": "e619af60-043e-4636-878e-0add35e36791",
+      "tag": "France | mama544.baklajann.ru | XHTTP | [#LSO - #LinSpisokObhod]",
+      "server": "88.218.78.87",
+      "server_port": 8443,
+      "uuid": "f74514f6-6e00-4952-8e31-b6a619f1900f",
       "tls": {
         "enabled": true,
-        "server_name": "dzen.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik",
-          "short_id": "7062de7476118c96"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "sxlv9448"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Estonia | ya.ru | GRPC | [#LSO - #LinSpisokObhod]",
-      "server": "95.85.245.229",
-      "server_port": 8444,
-      "uuid": "e8a2d53f-82e9-4f80-ba5b-9157e2e57184",
-      "tls": {
-        "enabled": true,
-        "server_name": "ya.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "-LZWvYUr-ooypUACWUpguwauiXF1WgyVGHzM6rgxfHc",
-          "short_id": "1bf4bd6267db4810"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "k7f3qx9api"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "The Netherlands | stats.vk-portal.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "80.74.24.31",
-      "server_port": 443,
-      "uuid": "ea3aea03-9b34-4e4f-b65a-c6845db78b46",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "stats.vk-portal.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do",
-          "short_id": "3c6fc84d"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "France | fr-ufo.maxleshax.icu | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "194.76.147.247",
-      "server_port": 443,
-      "uuid": "f7b106e5-16d8-43e7-99c4-1a36f53a67dd",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fr-ufo.maxleshax.icu",
-        "reality": {
-          "enabled": true,
-          "public_key": "bpfkkYZz8a9UYFJbn_YXgBoJL9egwyxHiqznMpXyPT8",
-          "short_id": "71c5a02053cc07ed"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | lk.sowt.app | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "95.129.232.245",
-      "server_port": 443,
-      "uuid": "fda22ef1-d918-4351-958d-5262c6ea1f47",
-      "tls": {
-        "enabled": true,
-        "server_name": "lk.sowt.app",
+        "server_name": "mama544.baklajann.ru",
         "alpn": [
+          "h3",
+          "h2",
           "http/1.1"
         ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/videos/session/mp4",
-        "headers": {
-          "Host": "lk.sowt.app"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | start.console.pc-club.app | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "95.129.236.171",
-      "server_port": 443,
-      "uuid": "fda22ef1-d918-4351-958d-5262c6ea1f47",
-      "tls": {
-        "enabled": true,
-        "server_name": "start.console.pc-club.app",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/videos/session/mp4",
-        "headers": {
-          "Host": "start.console.pc-club.app"
         }
       }
     },
