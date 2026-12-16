@@ -1,5 +1,5 @@
 proxies:
-- name: 'подписка #LSO© обновлена 2026-12-16 11:04:45 [#LSO - #LinSpisokObhod]'
+- name: 'подписка #LSO© обновлена 2026-12-16 21:57:31 [#LSO - #LinSpisokObhod]'
   type: vless
   server: update.lso
   port: 443
@@ -21,7 +21,7 @@ proxies:
   port: 443
   uuid: about2
   udp: true
-- name: 'Подписка #LSO© Всего конфигов: 68 [#LSO - #LinSpisokObhod]'
+- name: 'Подписка #LSO© Всего конфигов: 69 [#LSO - #LinSpisokObhod]'
   type: vless
   server: all.lso
   port: 443
@@ -29,7 +29,7 @@ proxies:
   udp: true
   tls: true
   servername: all.lso
-- name: 'Подписка #LSO© Vless: 67 [#LSO - #LinSpisokObhod]'
+- name: 'Подписка #LSO© Vless: 65 [#LSO - #LinSpisokObhod]'
   type: vless
   server: vless.about.lso
   port: 443
@@ -37,7 +37,7 @@ proxies:
   udp: true
   tls: true
   servername: vless.about.lso
-- name: 'Подписка #LSO© Trojan: 0 [#LSO - #LinSpisokObhod]'
+- name: 'Подписка #LSO© Trojan: 1 [#LSO - #LinSpisokObhod]'
   type: trojan
   server: trojan.about.lso
   port: 443
@@ -55,7 +55,7 @@ proxies:
   sni: hy2.lso
   obfs: salamander
   obfs-password: hy2
-- name: 'Подписка #LSO© Vmess: 1 [#LSO - #LinSpisokObhod]'
+- name: 'Подписка #LSO© Vmess: 3 [#LSO - #LinSpisokObhod]'
   type: vless
   server: vmess.about.lso
   port: 443
@@ -79,6 +79,18 @@ proxies:
   udp: true
   tls: true
   servername: support.lso
+- name: 'Poland | login.vk.com | GRPC | [#LSO - #LinSpisokObhod]'
+  type: trojan
+  server: 95.85.229.250
+  port: 2084
+  password: VSU1aV7HX4HaNVMFYv7YW4kxeWhYamwG
+  udp: true
+  skip-cert-verify: false
+  sni: login.vk.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-health-check
 - name: 'Russia | ktbglppbcjbtwbwidu.fcloudservices.site | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 185.189.195.19
@@ -88,59 +100,6 @@ proxies:
   tls: true
   servername: ktbglppbcjbtwbwidu.fcloudservices.site
   client-fingerprint: firefox
-- name: 'Russia | aster.imtherockstar.men | RAW | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 37.143.15.219
-  port: 443
-  uuid: 0c556f6b-27fe-46e2-af70-a58a58278f5f
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 7Z7mtDqHBI9iiKiRdLb9NsfZQ-hvDviOgieC47Bva24
-    short-id: 80492a744f7f27bb
-  servername: aster.imtherockstar.men
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: raw
-- name: 'Russia | mail.google.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 109.248.239.170
-  port: 443
-  uuid: 0ee37a27-ce91-03e9-8861-03a55aad1b40
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA
-    short-id: df52bcc58115a930
-  servername: mail.google.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Russia | mail.google.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 109.248.239.172
-  port: 443
-  uuid: 0ee37a27-ce91-03e9-8861-03a55aad1b40
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA
-    short-id: df52bcc58115a930
-  servername: mail.google.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Russia | mail.google.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 109.248.239.208
-  port: 443
-  uuid: 0ee37a27-ce91-03e9-8861-03a55aad1b40
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA
-    short-id: df52bcc58115a930
-  servername: mail.google.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
 - name: 'Russia | static.rutube.ru | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 159.194.229.179
@@ -153,6 +112,32 @@ proxies:
     short-id: '00000000'
   servername: static.rutube.ru
   client-fingerprint: qq
+  flow: xtls-rprx-vision
+- name: 'The Netherlands | vk.ru | TCP | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 85.10.147.85
+  port: 443
+  uuid: 159f66ab-622a-4760-9b41-3e4b6be8736f
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
+    short-id: 7c41e6ab7c162a95
+  servername: vk.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 'unknown | ads.x5.ru | unknown | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: sub-edge-09x-1g.whitenw.net
+  port: 10490
+  uuid: 1884de21-3a80-42cb-b723-00c445e7f3ca
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
+    short-id: '4326'
+  servername: ads.x5.ru
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 'United States | www.apple.com | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
@@ -179,33 +164,31 @@ proxies:
   network: ws
   ws-opts:
     path: /euapws
-- name: 'Singapore | 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev | WebSocket | [#LSO - #LinSpisokObhod]'
+- name: 'Russia | ras.rtkdvbr.cc | WebSocket | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 185.220.68.226
-  port: 20205
-  uuid: 282733b7-3cd4-4fa3-b6bd-beff60052f31
+  server: 185.86.147.204
+  port: 14443
+  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
   udp: true
   tls: true
-  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
-- name: 'Singapore | 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev | WebSocket | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 185.220.68.226
-  port: 20205
-  uuid: 282733b7-3cd4-4fa3-b6bd-beff60052f31
-  udp: true
-  tls: true
-  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+  servername: ras.rtkdvbr.cc
   client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /
-    headers:
-      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+    path: /euapws
+- name: 'Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 157.22.192.233
+  port: 443
+  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
+    short-id: 843f1527bf032568
+  servername: www.wildberries.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 - name: 'Germany | 8d3887t.nl25.h1clayd.shop | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 91.238.123.35
@@ -274,19 +257,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 'unknown | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: nda51kbd12va.whitenetwork.cloud
-  port: 8444
-  uuid: 39faa2cb-16f8-479b-8608-02e22e36a566
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: KtaiGtVP8F7Q2ePoD2GvrbF_S611MoK4iRrTqVPVgBU
-    short-id: 8cdecb23f4e1fb20
-  servername: passport.yandex.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
 - name: 'United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 5.161.18.186
@@ -301,6 +271,19 @@ proxies:
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   network: raw
+- name: 'United States | www.ya.ru | unknown | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 5.161.18.186
+  port: 443
+  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
+    short-id: 82ac653a007b1ae8
+  servername: www.ya.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 - name: 'United States | www.ya.ru | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 5.161.18.186
@@ -312,6 +295,19 @@ proxies:
     public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
     short-id: 82ac653a007b1ae8
   servername: www.ya.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 'Armenia | armenian-dream.justext.space | unknown | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 88.218.92.113
+  port: 443
+  uuid: 3d264d66-e9fb-4583-b75e-c031202e9600
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: AH8E2UtnifgXcpkqC9P9UZ6lOLMwl4KBetLjS4dp1wc
+    short-id: 03a55323
+  servername: armenian-dream.justext.space
   client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 'Russia | netakeh598.lkfnvflknsdn.com | unknown | [#LSO - #LinSpisokObhod]'
@@ -352,6 +348,30 @@ proxies:
     path: /ws?x=w-ysyghu
     headers:
       Host: volga-snabservice.ru
+- name: 'Russia | nemicro757.digritallol.com | TCP | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 5.188.156.20
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: 5mk-FoKr7UxEix5GsiVw5KYPwWCuJj_9BvzR0BNkZQc
+  servername: nemicro757.digritallol.com
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 'Russia | nemicro777.digritallol.com | TCP | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 5.188.156.20
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: 7ZpQCcm8sj-08J7d4kv_Cxcxwm6tTjs_-h_GugxT8Gc
+  servername: nemicro777.digritallol.com
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
 - name: 'Russia | nepaly597.lkfnvflknsdn.com | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 5.188.72.82
@@ -365,6 +385,19 @@ proxies:
   servername: nepaly597.lkfnvflknsdn.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
+- name: 'Russia | nevelo738.lkfnvflknsdn.com | TCP | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 5.188.72.82
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: -ZFsD5UM6UDyg8su6Lr7R4ere_CdkF5yU-Wh8aXVUVs
+    short-id: 4a81f33068dfdef3
+  servername: nevelo738.lkfnvflknsdn.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 - name: 'Russia | nenode729.lkfnvflknsdn.com | unknown | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 5.188.72.83
@@ -376,70 +409,6 @@ proxies:
     public-key: 9FDjpGWXCxhVqyEr5Q36f-f8jp0WtOTdIcujQr6Eglo
   servername: nenode729.lkfnvflknsdn.com
   client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Russia | nenode729.lkfnvflknsdn.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 5.188.72.83
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 9FDjpGWXCxhVqyEr5Q36f-f8jp0WtOTdIcujQr6Eglo
-  servername: nenode729.lkfnvflknsdn.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Russia | nevelo741.digritallol.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 5.188.72.83
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: Yyii7Nm8YylYkUu4oVquoamx9fBOSdSW9c3h7uMyeHo
-    short-id: 1adc6c35bbd8b3cb
-  servername: nevelo741.digritallol.com
-  client-fingerprint: qq
-  flow: xtls-rprx-vision
-- name: 'Russia | nevelo741.digritallol.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 5.188.72.83
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: Yyii7Nm8YylYkUu4oVquoamx9fBOSdSW9c3h7uMyeHo
-    short-id: 1adc6c35bbd8b3cb
-  servername: nevelo741.digritallol.com
-  client-fingerprint: qq
-  flow: xtls-rprx-vision
-- name: 'Russia | polhost683.digritallol.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 5.188.72.83
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: WXenkbeMNSct3nVzdLhoKdwMy5mg2HoRKMyxEGO_V34
-    short-id: 67375fb5fc0e8211
-  servername: polhost683.digritallol.com
-  client-fingerprint: qq
-  flow: xtls-rprx-vision
-- name: 'Russia | polhost683.digritallol.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 5.188.72.83
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: WXenkbeMNSct3nVzdLhoKdwMy5mg2HoRKMyxEGO_V34
-    short-id: 67375fb5fc0e8211
-  servername: polhost683.digritallol.com
-  client-fingerprint: qq
   flow: xtls-rprx-vision
 - name: 'Russia | gateway.console.pc-club.app | WebSocket | [#LSO - #LinSpisokObhod]'
   type: vless
@@ -455,20 +424,20 @@ proxies:
     path: /gateway/v1/ws/b038b793ebe4ef7320568c1fd590fd31
     headers:
       Host: gateway.console.pc-club.app
-- name: 'Russia | lk.nehtar.online | WebSocket | [#LSO - #LinSpisokObhod]'
+- name: 'Russia | gateway.console.pc-club.app | WebSocket | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 95.129.236.54
+  server: 95.129.236.171
   port: 443
   uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
   udp: true
   tls: true
-  servername: lk.nehtar.online
+  servername: gateway.console.pc-club.app
   client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /gateway/v1/ws/664a6330e44c11cef47aba817f840caa
+    path: /gateway/v1/ws/b038b793ebe4ef7320568c1fd590fd31
     headers:
-      Host: lk.nehtar.online
+      Host: gateway.console.pc-club.app
 - name: 'Switzerland | ch3.skskks.top | XHTTP | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 185.103.164.69
@@ -516,46 +485,23 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 'Russia | mediajets.ru | XHTTP | [#LSO - #LinSpisokObhod]'
+- name: 'Armenia | v2n4.11676767.xyz | WebSocket | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 95.129.236.5
-  port: 443
-  uuid: 5725fb87-4e27-4bf8-ac59-38dec279b9ef
-  udp: true
-  tls: true
-  servername: mediajets.ru
-  client-fingerprint: firefox
-  network: xhttp
-- name: 'Moldova | v2n5.11676767.xyz | WebSocket | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 194.180.191.200
-  port: 443
+  server: 88.218.92.157
+  port: 8443
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   udp: true
   tls: true
-  servername: v2n5.11676767.xyz
+  servername: v2n4.11676767.xyz
   client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /doujin/channels/cb
+    path: /resource/topics
     headers:
-      Host: v2n5.11676767.xyz
-- name: 'South Africa | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
+      Host: v2n4.11676767.xyz
+- name: 'South Korea | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 129.232.175.90
-  port: 8443
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: 'United States | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 152.233.5.178
+  server: 141.164.34.105
   port: 8443
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -579,6 +525,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   flow: xtls-rprx-vision
+- name: 'United States | cloudflare.com | TCP | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 185.215.133.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 - name: 'The Netherlands | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 188.166.109.59
@@ -592,9 +551,9 @@ proxies:
   servername: adfstat.yandex.ru
   client-fingerprint: random
   flow: xtls-rprx-vision
-- name: 'United States | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
+- name: 'The Netherlands | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 79.110.54.6
+  server: 188.166.109.59
   port: 8443
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -603,6 +562,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: adfstat.yandex.ru
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 'United States | cloudflare.com | TCP | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 216.152.155.194
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: random
   flow: xtls-rprx-vision
 - name: 'France | www.microsoft.com | TCP | [#LSO - #LinSpisokObhod]'
@@ -616,34 +588,6 @@ proxies:
     public-key: WQKkH8fhUL1HScfGdaVTAtCS-F1D5f-7NJgJ2gdwRyU
     short-id: 9c16f325
   servername: www.microsoft.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Russia | fi-1.cdn.fast1984.io | GRPC | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 46.19.64.16
-  port: 41612
-  uuid: 6b701680-935c-4d99-8c5c-d046c6514903
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: dFgE13r1tqFYqISzNiBcAlb72SBdyVX4dD1arhuIeAg
-    short-id: acbcd627784ae33c
-  servername: fi-1.cdn.fast1984.io
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 'Finland | max.ru | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 92.242.165.196
-  port: 7823
-  uuid: 6c8cc366-d241-4996-b5ca-f2f014f188a3
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
-    short-id: '4326'
-  servername: max.ru
   client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 'The Netherlands | max.ru | TCP | [#LSO - #LinSpisokObhod]'
@@ -685,6 +629,18 @@ proxies:
   servername: www.lenovo.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
+- name: 'Russia | volga-snabservice.ru | WebSocket | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 185.86.147.158
+  port: 443
+  uuid: 85683996-053a-4f82-9471-07b3bebdc8e9
+  udp: true
+  tls: true
+  servername: volga-snabservice.ru
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws?x=h1
 - name: 'Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 91.132.190.191
@@ -711,6 +667,33 @@ proxies:
   servername: www.wildberries.ru
   client-fingerprint: firefox
   flow: xtls-rprx-vision
+- name: 'unknown | imgproxy.cdn-tinkoff.ru | GRPC | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: base2.enclave-cloud.com
+  port: 5555
+  uuid: 8f89f5b0-256f-4261-8417-96a313a7ca93
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: oocOd0JoxKpy4w_6D2tL32vOZ2Ku8L9JEl-Qh9h08GM
+    short-id: 4d6b59c48c8017c5
+  servername: imgproxy.cdn-tinkoff.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: download
+- name: 'Russia | drawtogether.quest | WebSocket | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 185.86.147.211
+  port: 443
+  uuid: 90ba5db3-7555-4690-ace7-fe73178779d8
+  udp: true
+  tls: true
+  servername: drawtogether.quest
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/stream/DzJNurOKrQIP
 - name: 'Russia | ras.rtkdvbr.cc | WebSocket | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 185.86.147.204
@@ -724,35 +707,73 @@ proxies:
     path: /euapws
     headers:
       Host: ras.rtkdvbr.cc
-- name: 'Sweden | login.vk.com | GRPC | [#LSO - #LinSpisokObhod]'
+- name: 'Russia | ras.rtkdvbr.cc | WebSocket | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 95.85.241.0
-  port: 2083
-  uuid: 97cc4518-02df-4e4b-91a8-c14c633cfac3
+  server: 185.86.147.204
+  port: 14443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  udp: true
+  tls: true
+  servername: ras.rtkdvbr.cc
+  network: ws
+  ws-opts:
+    path: /euapws
+- name: 'unknown | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: cdn565.birtix-vids.net
+  port: 11220
+  uuid: 9d7d63da-2fa4-4839-9a43-cf004aa519fb
   udp: true
   tls: true
   reality-opts:
-    public-key: Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU
-    short-id: 58c5b3ee013bdc8f
-  servername: login.vk.com
+    public-key: EfWL-GObxQxF78qDlvbvgiW_pyZennWLAEnhMbMcT0U
+    short-id: cb88611a0edb7ebf
+  servername: passport.yandex.ru
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-health-check
-- name: 'Russia | smartcaptcha.yandexcloud.net | GRPC | [#LSO - #LinSpisokObhod]'
+  flow: xtls-rprx-vision
+- name: 'Russia | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 109.120.182.149
+  server: 188.225.75.31
+  port: 20081
+  uuid: a1b0ad8f-457b-45b4-80e6-3bc5caa42c94
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: XNRqBVhMN7DRE0OnISDpLpIr2x7V6reBNg1BdBPP8jk
+    short-id: 29680d77
+  servername: api-maps.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 'Russia | api-05.maxcdn.lc | GRPC | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 82.202.180.130
   port: 443
-  uuid: a9cdc5b0-8f09-4687-a336-3f8e60edcef7
+  uuid: ada7e824-5efe-46f9-bbe9-0568f7798800
   udp: true
   tls: true
   reality-opts:
-    public-key: EXYJTbcuRW1NCoJklqW5X7Rp4tpOz-aOI2VT-ABygFY
-  servername: smartcaptcha.yandexcloud.net
+    public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
+    short-id: 316d0a3751f3122d
+  servername: api-05.maxcdn.lc
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc
+    grpc-service-name: google.storage.v2.Storage
+- name: 'Russia | api-05.maxcdn.lc | GRPC | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 82.202.180.130
+  port: 443
+  uuid: ada7e824-5efe-46f9-bbe9-0568f7798800
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
+    short-id: 316d0a3751f3122d
+  servername: api-05.maxcdn.lc
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: google.storage.v2.Storage
 - name: 'France | passport.yandex.ru | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
   server: 161.97.160.224
@@ -779,155 +800,101 @@ proxies:
   servername: passport.yandex.ru
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-- name: 'Russia | ya.ru | TCP | [#LSO - #LinSpisokObhod]'
+- name: 'Iran | sslcfgs.netbazshop.ir | XHTTP | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 45.11.27.211
+  server: 185.243.49.2
+  port: 2083
+  uuid: c4262aa3-5fc7-474c-a312-086bfb72987b
+  udp: true
+  tls: true
+  servername: sslcfgs.netbazshop.ir
+  client-fingerprint: firefox
+  network: xhttp
+- name: 'Russia | ras.rtkdvbr.cc | WebSocket | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 185.86.147.204
+  port: 14443
+  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
+  udp: true
+  tls: true
+  servername: ras.rtkdvbr.cc
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /euapws
+- name: 'Russia | ras.rtkdvbr.cc | WebSocket | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 185.86.147.204
+  port: 14443
+  uuid: ce60038e-92df-41ab-8a8b-91ae2bd16c04
+  udp: true
+  tls: true
+  servername: ras.rtkdvbr.cc
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /euapws
+- name: 'Switzerland | yandex.ru | XHTTP | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 85.208.69.43
+  port: 33055
+  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: 1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo
+    short-id: '77'
+  servername: yandex.ru
+  network: xhttp
+- name: 'Russia | trx.tools | WebSocket | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 185.178.208.167
   port: 443
-  uuid: bc0daeea-0ca5-4b28-91c7-361efb0c6de9
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
   udp: true
   tls: true
-  reality-opts:
-    public-key: H2Fc4KUoYZ7TxROfpzNGfwxMSoopwAlFr-RbDKIuo3Q
-  servername: ya.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Russia | smartcaptcha.yandexcloud.net | RAW | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 46.254.19.228
-  port: 3443
-  uuid: be7fc0ea-6548-4bb2-8f83-85973c0ea8d4
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 4oiWlOWUv0QCnwydqyOA7sBvR6JWFe7-f8YOFN2kXCQ
-  servername: smartcaptcha.yandexcloud.net
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: raw
-- name: 'Russia | smartcaptcha.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 46.254.19.228
-  port: 3443
-  uuid: be7fc0ea-6548-4bb2-8f83-85973c0ea8d4
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 4oiWlOWUv0QCnwydqyOA7sBvR6JWFe7-f8YOFN2kXCQ
-  servername: smartcaptcha.yandexcloud.net
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Russia | eh.vk.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 46.254.19.228
-  port: 443
-  uuid: be7fc0ea-6548-4bb2-8f83-85973c0ea8d4
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: X1M7Fd99WDlb1_5jDILCqBUPrrMoR4a1vpCEy71J2W4
-  servername: eh.vk.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Russia | smartcaptcha.yandexcloud.net | RAW | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 46.254.19.39
-  port: 443
-  uuid: be7fc0ea-6548-4bb2-8f83-85973c0ea8d4
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: maEcFG2CQupwOGLZQfCreUqukBqbcvog67-zVx9exB0
-  servername: smartcaptcha.yandexcloud.net
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: raw
-- name: 'Russia | smartcaptcha.yandexcloud.net | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 46.254.19.39
-  port: 443
-  uuid: be7fc0ea-6548-4bb2-8f83-85973c0ea8d4
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: maEcFG2CQupwOGLZQfCreUqukBqbcvog67-zVx9exB0
-  servername: smartcaptcha.yandexcloud.net
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Russia | strm.yandex.net | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 89.223.7.251
-  port: 2053
-  uuid: be9e8d7f-2046-46ec-8226-9b73abdd16a3
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: zainb9IJdm06lF0R_iXm7jJS-d93UI3NSO8xHbhrCiE
-    short-id: 2cba5882b6a81b07
-  servername: strm.yandex.net
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 'Germany | 04535dt.us8.h1clayd.click | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 91.238.123.9
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
-    short-id: ba2a3dce62b99092
-  servername: 04535dt.us8.h1clayd.click
-  client-fingerprint: firefox
-- name: 'Latvia | m.vk.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-    short-id: 67ece882d65d0f1a
-  servername: m.vk.com
-  client-fingerprint: firefox
-- name: 'Latvia | m.vk.com | TCP | [#LSO - #LinSpisokObhod]'
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-    short-id: 67ece882d65d0f1a
-  servername: m.vk.com
+  servername: trx.tools
   client-fingerprint: edge
-- name: 'Russia | max.ru | GRPC | [#LSO - #LinSpisokObhod]'
+  network: ws
+  ws-opts:
+    path: /api/v2/partner-ddg/
+    headers:
+      Host: s677777.autokupol.ru
+- name: 'Russia | smallyak.com | WebSocket | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 5.129.198.91
-  port: 443
-  uuid: ea6efc82-613f-4ca2-aa7e-80cd5b6c69e2
+  server: 185.86.145.118
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: smallyak.com
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: 'Russia | 1.4.8.8 | unknown | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 79.174.92.188
+  port: 555
+  uuid: f4808691-f4f7-43ca-9282-76efcb2cb610
   udp: true
   tls: true
   reality-opts:
-    public-key: ObXkNEWyQSgppiNVxCKrFV6_8o08BdhA0j5lZZ2jAC4
-    short-id: e586ab4cb26fd3ab
-  servername: max.ru
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.4.8.8
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: vosk-grpc
-- name: 'Germany | cover.eurocast.work | TCP | [#LSO - #LinSpisokObhod]'
+- name: 'unknown | 05.img.avito.st | TCP | [#LSO - #LinSpisokObhod]'
   type: vless
-  server: 185.229.207.88
-  port: 30446
-  uuid: f45790f1-16bc-4b85-8338-ad71de3bf649
+  server: bvcxzasdfg.proxyaether.online
+  port: 8443
+  uuid: f5e77f0f-619d-4c09-87a0-19bbbc93374a
   udp: true
   tls: true
   reality-opts:
-    public-key: 9wO-CaxRpzbgEJmiIqFLMjAM_e5FgDG1COxg3wjNQzc
-    short-id: 4e03e98ee4fcb9d1
-  servername: cover.eurocast.work
+    public-key: fF67iKHu3Lji8KHktHOZvd6Rr45Fl0m3vay7y8Atlxg
+  servername: 05.img.avito.st
   client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 'Russia | cubeland.top | WebSocket | [#LSO - #LinSpisokObhod]'
@@ -942,9 +909,41 @@ proxies:
   network: ws
   ws-opts:
     path: /api/v2/client/session/connect
+- name: 'Russia | ras.rtkdvbr.cc | WebSocket | [#LSO - #LinSpisokObhod]'
+  type: vless
+  server: 185.86.147.204
+  port: 14443
+  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
+  udp: true
+  tls: true
+  servername: ras.rtkdvbr.cc
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /euapws
 - name: 'Singapore | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]'
   type: vmess
   server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 'Portugal | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]'
+  type: vmess
+  server: 185.222.203.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 'United States | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]'
+  type: vmess
+  server: 185.215.133.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
