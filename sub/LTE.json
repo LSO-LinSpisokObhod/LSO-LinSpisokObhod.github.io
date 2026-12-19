@@ -33,7 +33,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "подписка #LSO© обновлена 2026-12-19 20:40:10 [#LSO - #LinSpisokObhod]",
+      "tag": "подписка #LSO© обновлена 2026-12-20 00:17:28 [#LSO - #LinSpisokObhod]",
       "server": "update.lso",
       "server_port": 443,
       "uuid": "update",
@@ -62,7 +62,7 @@
     },
     {
       "type": "vless",
-      "tag": "Подписка #LSO© Всего конфигов: 77 [#LSO - #LinSpisokObhod]",
+      "tag": "Подписка #LSO© Всего конфигов: 70 [#LSO - #LinSpisokObhod]",
       "server": "all.lso",
       "server_port": 443,
       "uuid": "all",
@@ -73,7 +73,7 @@
     },
     {
       "type": "vless",
-      "tag": "Подписка #LSO© Vless: 62 [#LSO - #LinSpisokObhod]",
+      "tag": "Подписка #LSO© Vless: 56 [#LSO - #LinSpisokObhod]",
       "server": "vless.about.lso",
       "server_port": 443,
       "uuid": "vless",
@@ -110,7 +110,7 @@
     },
     {
       "type": "vless",
-      "tag": "Подписка #LSO© Vmess: 15 [#LSO - #LinSpisokObhod]",
+      "tag": "Подписка #LSO© Vmess: 14 [#LSO - #LinSpisokObhod]",
       "server": "vmess.about.lso",
       "server_port": 443,
       "uuid": "vmess",
@@ -154,6 +154,28 @@
           "enabled": true,
           "fingerprint": "ios"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Russia | balancer.fast1984.io | GRPC | [#LSO - #LinSpisokObhod]",
+      "server": "46.19.64.16",
+      "server_port": 31444,
+      "uuid": "07a6d1d9-5bcd-4828-a8ff-74dd1a0e5aee",
+      "tls": {
+        "enabled": true,
+        "server_name": "balancer.fast1984.io",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "reserve-grpc"
       }
     },
     {
@@ -308,25 +330,6 @@
     },
     {
       "type": "vless",
-      "tag": "Germany | plugintile.videostockmarket.org | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "185.99.96.22",
-      "server_port": 443,
-      "uuid": "2c93f209-3e76-0002-b741-67967b43448c",
-      "tls": {
-        "enabled": true,
-        "server_name": "plugintile.videostockmarket.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/media/ws/"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "Germany | 8d3887t.nl25.h1clayd.shop | TCP | [#LSO - #LinSpisokObhod]",
       "server": "91.238.123.35",
       "server_port": 443,
@@ -431,69 +434,6 @@
     },
     {
       "type": "vless",
-      "tag": "Russia | ok.ru | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "188.225.84.213",
-      "server_port": 443,
-      "uuid": "31d645f1-1bda-455e-9d2d-28ab94ab2972",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ok.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs",
-          "short_id": "8c0c9c38452f4c74"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | dzen.ru | unknown | [#LSO - #LinSpisokObhod]",
-      "server": "195.2.78.181",
-      "server_port": 443,
-      "uuid": "31d645f1-1bda-455e-9d2d-28ab94ab2972",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "dzen.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig",
-          "short_id": "fc8ad4c8bcdf2be7"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | dzen.ru | unknown | [#LSO - #LinSpisokObhod]",
-      "server": "45.150.36.56",
-      "server_port": 8443,
-      "uuid": "31d645f1-1bda-455e-9d2d-28ab94ab2972",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "dzen.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "nCJFRlIrId9N0S4RY5ju3gXPdX1CZTvJ72IfvGpzZiY",
-          "short_id": "4341d6b057e99954"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod]",
       "server": "5.161.18.186",
       "server_port": 443,
@@ -515,7 +455,7 @@
     },
     {
       "type": "vless",
-      "tag": "United States | www.ya.ru | TCP | [#LSO - #LinSpisokObhod]",
+      "tag": "United States | www.ya.ru | RAW | [#LSO - #LinSpisokObhod]",
       "server": "5.161.18.186",
       "server_port": 443,
       "uuid": "3c86ce8d-764e-4268-8271-2b6315919a4c",
@@ -586,6 +526,27 @@
     },
     {
       "type": "vless",
+      "tag": "Russia | dev.max.ru | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "185.86.145.90",
+      "server_port": 443,
+      "uuid": "4c4fe967-fe75-4345-aaef-1b43f21e0e7c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "dev.max.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "T7gnx_q-1m5tXh0nNQrURbh_FYmlT4KtrB5uvSEJUBQ",
+          "short_id": "a516a57806be5ca5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "Japan | jp3.yohototo.top | WebSocket | [#LSO - #LinSpisokObhod]",
       "server": "185.222.43.175",
       "server_port": 443,
@@ -625,48 +586,6 @@
     },
     {
       "type": "vless",
-      "tag": "South Korea | adfstat.yandex.ru | unknown | [#LSO - #LinSpisokObhod]",
-      "server": "141.164.34.105",
-      "server_port": 8443,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "adfstat.yandex.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "South Korea | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "141.164.34.105",
-      "server_port": 8443,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "adfstat.yandex.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "United States | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]",
       "server": "142.214.215.218",
       "server_port": 8443,
@@ -703,28 +622,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Singapore | adfstat.yandex.ru | unknown | [#LSO - #LinSpisokObhod]",
-      "server": "149.88.107.38",
-      "server_port": 8443,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "adfstat.yandex.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -732,6 +630,27 @@
       "type": "vless",
       "tag": "Singapore | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]",
       "server": "149.88.107.38",
+      "server_port": 8443,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "adfstat.yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "The Netherlands | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "167.71.75.187",
       "server_port": 8443,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -856,56 +775,56 @@
     },
     {
       "type": "vless",
-      "tag": "United States | cloudflare.com | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "216.152.155.194",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "United States | cloudflare.com | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "216.152.155.194",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "France | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "46.105.222.153",
+      "tag": "The Netherlands | adfstat.yandex.ru | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "188.166.109.59",
       "server_port": 8443,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "adfstat.yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "United States | cloudflare.com | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "216.152.155.194",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "United States | cloudflare.com | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "216.152.155.194",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
@@ -976,7 +895,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         }
       }
     },
@@ -1040,48 +959,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | www.samsung.com | unknown | [#LSO - #LinSpisokObhod]",
-      "server": "5.45.82.232",
-      "server_port": 8443,
-      "uuid": "70de51bd-7885-4713-bb7c-66dd3d86f0ad",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.samsung.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "cI2DaXzYswTm8NQVHgtzYgjMb7PHIvzTfE5Ac4UZkiA",
-          "short_id": "3e49dc6578160e8d"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Austria | api-maps.yandex.ru | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "85.192.27.148",
-      "server_port": 4443,
-      "uuid": "8182a5f5-f32c-47de-ac38-010e8681d7cb",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-maps.yandex.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE",
-          "short_id": "3f645109a2aeec5c"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
         }
       }
     },
@@ -1171,27 +1048,6 @@
     },
     {
       "type": "vless",
-      "tag": "Russia | www.wildberries.ru | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "91.132.190.191",
-      "server_port": 443,
-      "uuid": "86fc90d5-67de-46cb-b1b9-c98067c80df9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.wildberries.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs",
-          "short_id": "793396d68d218397"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "Russia | www.wildberries.ru | unknown | [#LSO - #LinSpisokObhod]",
       "server": "91.132.190.191",
       "server_port": 443,
@@ -1213,17 +1069,39 @@
     },
     {
       "type": "vless",
-      "tag": "Russia | ya.ru | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "138.16.160.132",
-      "server_port": 443,
-      "uuid": "Fluffy_VPN-IrUwcGXw",
+      "tag": "Russia | ligastavok.ru | RAW | [#LSO - #LinSpisokObhod]",
+      "server": "185.86.145.174",
+      "server_port": 20004,
+      "uuid": "a317d10c-936a-4179-a4b2-996d258d75aa",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ya.ru",
+        "server_name": "ligastavok.ru",
         "reality": {
           "enabled": true,
-          "public_key": "lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY"
+          "public_key": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+          "short_id": "f28145401b4f633a"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Russia | ligastavok.ru | unknown | [#LSO - #LinSpisokObhod]",
+      "server": "185.86.145.174",
+      "server_port": 20004,
+      "uuid": "a317d10c-936a-4179-a4b2-996d258d75aa",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ligastavok.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+          "short_id": "f28145401b4f633a"
         },
         "utls": {
           "enabled": true,
@@ -1278,6 +1156,46 @@
     },
     {
       "type": "vless",
+      "tag": "Switzerland | yandex.ru | XHTTP | [#LSO - #LinSpisokObhod]",
+      "server": "85.208.69.43",
+      "server_port": 33055,
+      "uuid": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
+      "tls": {
+        "enabled": true,
+        "server_name": "yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo",
+          "short_id": "77"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Switzerland | yandex.ru | XHTTP | [#LSO - #LinSpisokObhod]",
+      "server": "85.208.69.43",
+      "server_port": 33055,
+      "uuid": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
+      "tls": {
+        "enabled": true,
+        "server_name": "yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo",
+          "short_id": "77"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "Latvia | m.vk.com | TCP | [#LSO - #LinSpisokObhod]",
       "server": "45.38.143.210",
       "server_port": 30584,
@@ -1315,47 +1233,17 @@
     },
     {
       "type": "vless",
-      "tag": "The Netherlands | stats.vk-portal.net | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "31.56.214.177",
+      "tag": "Russia | api.ru.fast1984.io | unknown | [#LSO - #LinSpisokObhod]",
+      "server": "46.19.64.16",
       "server_port": 443,
-      "uuid": "cecddddf-a828-4a7a-9551-ef8639433fab",
+      "uuid": "dc4e89e0-ea9b-4805-87ca-28bb5aca48ab",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "stats.vk-portal.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "vzamP-yXZ90g63ZB2Vz9q_N-vCPTKbK2wjgj4YTrMls",
-          "short_id": "96b03b7e42d070a0"
-        },
+        "server_name": "api.ru.fast1984.io",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | trx.tools | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
-      "tls": {
-        "enabled": true,
-        "server_name": "trx.tools",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/partner-ddg/",
-        "headers": {
-          "Host": "s677777.autokupol.ru"
+          "fingerprint": "ios"
         }
       }
     },
@@ -1393,49 +1281,10 @@
       "tls": {
         "enabled": true,
         "server_name": "dearsail.com",
-        "alpn": [
-          "http/1.1",
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "Russia | metrics.api.downloader-pet.xyz | WebSocket | [#LSO - #LinSpisokObhod]",
-      "server": "91.215.43.80",
-      "server_port": 443,
-      "uuid": "f7f43d1a-8cda-484b-9f93-eb8519fb2011",
-      "tls": {
-        "enabled": true,
-        "server_name": "metrics.api.downloader-pet.xyz",
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/gateway/v1/ws/1552bc4c8ea6a98aabb744e2f7ccf17c"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "Singapore | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "87.229.48.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -1453,8 +1302,21 @@
     },
     {
       "type": "vmess",
+      "tag": "Singapore | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "87.229.48.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "United States | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "216.152.155.212",
+      "server": "185.242.5.218",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -1468,6 +1330,19 @@
       "type": "vmess",
       "tag": "United States | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]",
       "server": "185.215.132.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "United States | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]",
+      "server": "216.152.155.212",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -1523,32 +1398,6 @@
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "United States | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "185.242.5.218",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "United States | xmfhlpy.com | TCP | [#LSO - #LinSpisokObhod]",
-      "server": "185.215.133.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "none",
       "alter_id": 0,
       "tls": {
         "enabled": true,
